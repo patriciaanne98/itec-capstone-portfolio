@@ -42,8 +42,8 @@
       <h1>The Price of Place</h1>
 
       <p class="case-subtitle">
-        How much home does $1 million buy in America? It depends
-        almost entirely on where you buy it.
+        How much home does $1 million buy? About <strong>4,082 sq ft</strong>
+        in Little Rock, but only <strong>912 sq ft</strong> in New York.
       </p>
 
       <div class="case-meta">
@@ -51,29 +51,6 @@
         <div><span>YEAR</span><p>2026</p></div>
         <div><span>DATA</span><p>25 listings · 5 markets</p></div>
         <div><span>TOOLS</span><p>SQLite, SQL, JavaScript</p></div>
-      </div>
-
-    </section>
-
-
-    <!-- THE QUESTION + SHORT ANSWER -->
-    <section class="pp-question">
-
-      <div class="pp-question-inner">
-        <span class="pp-label">THE RESEARCH QUESTION</span>
-        <p class="pp-question-text">
-          If you spent the same $1 million on a home in five different
-          U.S. cities, how much living space would you actually get?
-        </p>
-      </div>
-
-      <div class="pp-answer">
-        <span class="pp-label">THE SHORT ANSWER</span>
-        <p>
-          In Little Rock, about <strong>4,082 sq ft</strong>.
-          In New York, about <strong>912 sq ft</strong>.
-          Same budget, <strong>4.5×</strong> the space.
-        </p>
       </div>
 
     </section>
@@ -94,7 +71,7 @@
 
       <article class="pp-finding">
         <strong>Condo <span class="pp-vs">vs.</span> house</strong>
-        <p>Every New York and San Francisco listing was a condo. Every Austin and Little Rock listing was a single-family home.</p>
+        <p>$1M bought only condos in New York and San Francisco, and only houses in Austin and Little Rock.</p>
       </article>
 
       <article class="pp-finding">
@@ -105,15 +82,13 @@
     </section>
 
 
-    <!-- IMMERSIVE: FLOOR AREA TO SCALE -->
+    <!-- 01: HOUSES TO SCALE -->
     <section class="pp-scale" id="scale">
 
       <div class="pp-section-head">
         <span class="pp-label">01 / SEE THE DIFFERENCE</span>
         <h2>Your budget, drawn to scale.</h2>
-        <p>
-          Each house is sized to the floor area your budget buys in that city, drawn at true relative size. Slide to change the budget.
-        </p>
+        <p>Each house is sized to the space your budget buys in that city. Slide to change the budget.</p>
       </div>
 
       <div class="pp-budget">
@@ -126,45 +101,22 @@
       </div>
 
       <div class="pp-scale-stage">
-        <div class="pp-plan" id="plan" role="img" aria-label="Nested squares comparing floor area by city"></div>
-
+        <div class="pp-plan" id="plan" role="img" aria-label="Floor area by city"></div>
         <ol class="pp-legend" id="legend"></ol>
       </div>
 
-      <p class="pp-note">
-        House areas use each city's average price per square foot. This shows relative size, not real floor plans.
-      </p>
+      <p class="pp-note">Sizes use each city's average price per square foot. Relative size only, not real floor plans.</p>
 
     </section>
 
 
-    <!-- PRICE PER SQUARE FOOT -->
+    <!-- 02: PRICE PER SQUARE FOOT -->
     <section class="pp-section">
 
       <div class="pp-section-head">
         <span class="pp-label">02 / THE MEASURE</span>
-        <h2>Why price per square foot?</h2>
-        <p>
-          Listing prices alone can't compare markets, because a $1M condo
-          and a $1M house are very different things. Dividing price by
-          size puts every home on the same scale.
-        </p>
-      </div>
-
-      <div class="pp-define">
-        <div class="pp-term">
-          <span>Price per square foot</span>
-          <p>Listing price ÷ interior living area. The lower it is, the more space each dollar buys.</p>
-          <code>$995,000 ÷ 3,924 sq ft = $254 / sq ft</code>
-        </div>
-        <div class="pp-term">
-          <span>Asking price</span>
-          <p>The price a seller lists a home for. Final sale prices can be higher or lower.</p>
-        </div>
-        <div class="pp-term">
-          <span>Purchasing power</span>
-          <p>How much home a fixed budget buys. Here: $1,000,000 ÷ average price per sq ft.</p>
-        </div>
+        <h2>Price per square foot.</h2>
+        <p>Listing price ÷ living area. It puts condos and houses on the same scale: the lower it is, the more space each dollar buys.</p>
       </div>
 
       <div class="pp-bars" id="ppsf-chart" aria-label="Average price per square foot by city"></div>
@@ -172,31 +124,20 @@
       <aside class="pp-takeaway">
         <span>WHAT THIS MEANS</span>
         <p>
-          The two coastal markets cost roughly <strong>four times more per square foot</strong>
-          than Little Rock. Miami and Austin sit in the middle, where $1M still
-          buys a family-sized home.
+          New York and San Francisco cost about <strong>4× more per square foot</strong>
+          than Little Rock. In Miami and Austin, $1M still buys a family-sized house.
         </p>
       </aside>
 
     </section>
 
 
-    <!-- PURPLE HEADLINE MOMENT -->
-    <section class="pp-headline" aria-label="Headline finding">
-      <p>
-        For the price of a <strong>2-bedroom condo</strong> in New York,
-        you could buy a <strong>5-bedroom house</strong> in Little Rock.
-      </p>
-    </section>
-
-
-    <!-- CITY EXPLORER -->
+    <!-- 03: EXPLORE -->
     <section class="pp-section pp-explore" id="explore">
 
       <div class="pp-section-head">
-        <span class="pp-label">03 / EXPLORE THE MARKETS</span>
-        <h2>What does $1M look like in each city?</h2>
-        <p>Pick a market to see its averages and the actual listings behind them.</p>
+        <span class="pp-label">03 / EXPLORE</span>
+        <h2>What $1M looks like in each city.</h2>
       </div>
 
       <div class="pp-tabs" id="city-tabs" role="tablist" aria-label="Choose a city"></div>
@@ -206,99 +147,69 @@
     </section>
 
 
-    <!-- WHAT DRIVES THE GAP -->
-    <section class="pp-section pp-drivers">
+    <!-- BEHIND THE RESEARCH -->
+    <section class="pp-section pp-research" id="research">
 
       <div class="pp-section-head">
-        <span class="pp-label">04 / CONTEXT</span>
-        <h2>What drives the gap?</h2>
-        <p>
-          This dataset measures the gap, not its causes. These are the
-          factors housing researchers commonly point to.
-        </p>
+        <span class="pp-label">04 / BEHIND THE RESEARCH</span>
+        <h2>How it was made.</h2>
+        <p>25 real listings, 5 per city, collected Nov 28, 2026, stored in SQLite and analyzed with SQL.</p>
       </div>
 
-      <div class="pp-driver-grid">
-        <article>
-          <span>01</span>
-          <h3>Land scarcity</h3>
-          <p>Dense coastal cities have little open land, so buyers pay more for each foot of space and build up instead of out.</p>
-        </article>
-        <article>
-          <span>02</span>
-          <h3>Jobs and incomes</h3>
-          <p>High-wage job centers attract buyers who can afford to bid prices higher.</p>
-        </article>
-        <article>
-          <span>03</span>
-          <h3>Housing type</h3>
-          <p>In dense markets, $1M mostly buys condos. In others, it buys detached houses with yards.</p>
-        </article>
-        <article>
-          <span>04</span>
-          <h3>Supply and zoning</h3>
-          <p>Rules on what and where new housing can be built affect how quickly supply keeps up with demand.</p>
-        </article>
-      </div>
+      <div class="pp-accordion">
 
-    </section>
+        <details>
+          <summary>Method</summary>
+          <ol class="pp-steps">
+            <li>
+              <h3>Collect</h3>
+              <p>25 active listings asking $925K–$1.1M, from Redfin, Zillow, and Realtor.com.</p>
+            </li>
+            <li>
+              <h3>Structure</h3>
+              <p>A SQLite database with three related tables, keys, and checks to keep data clean.</p>
+            </li>
+            <li>
+              <h3>Analyze</h3>
+              <p>SQL joins and averages calculate price per square foot and purchasing power.</p>
+            </li>
+            <li>
+              <h3>Visualize</h3>
+              <p>Results exported to JSON and turned into the charts on this page.</p>
+            </li>
+          </ol>
+        </details>
 
+        <details>
+          <summary>Data &amp; SQL</summary>
+          <div class="pp-tech">
 
-    <!-- METHOD -->
-    <section class="pp-section pp-method">
+            <div class="pp-erd" aria-label="Database structure">
+              <div class="pp-table">
+                <h4>cities</h4>
+                <div><b>PK</b> city_id</div>
+                <div>city_name</div>
+                <div>state</div>
+              </div>
+              <div class="pp-table pp-table-main">
+                <h4>properties</h4>
+                <div><b>PK</b> property_id</div>
+                <div><b>FK</b> city_id</div>
+                <div><b>FK</b> type_id</div>
+                <div>listing_price</div>
+                <div>square_feet</div>
+                <div>bedrooms · bathrooms</div>
+                <div>source_url · date_collected</div>
+              </div>
+              <div class="pp-table">
+                <h4>property_types</h4>
+                <div><b>PK</b> type_id</div>
+                <div>type_name</div>
+              </div>
+            </div>
 
-      <div class="pp-section-head">
-        <span class="pp-label">05 / METHOD</span>
-        <h2>How the research was done.</h2>
-      </div>
-
-      <ol class="pp-steps">
-        <li>
-          <h3>Collect</h3>
-          <p>25 active listings, 5 per city, asking $925K–$1.1M. Pulled from Redfin, Zillow, and Realtor.com on Nov 28, 2026.</p>
-        </li>
-        <li>
-          <h3>Structure</h3>
-          <p>Stored in a SQLite database with three related tables, using keys and checks to keep the data clean.</p>
-        </li>
-        <li>
-          <h3>Analyze</h3>
-          <p>SQL joins and averages calculated price per square foot and purchasing power for each market.</p>
-        </li>
-        <li>
-          <h3>Visualize</h3>
-          <p>Results exported to JSON and turned into the interactive charts on this page.</p>
-        </li>
-      </ol>
-
-      <div class="pp-tech">
-
-        <div class="pp-erd" aria-label="Database structure">
-          <div class="pp-table">
-            <h4>cities</h4>
-            <div><b>PK</b> city_id</div>
-            <div>city_name</div>
-            <div>state</div>
-          </div>
-          <div class="pp-table pp-table-main">
-            <h4>properties</h4>
-            <div><b>PK</b> property_id</div>
-            <div><b>FK</b> city_id</div>
-            <div><b>FK</b> type_id</div>
-            <div>listing_price</div>
-            <div>square_feet</div>
-            <div>bedrooms · bathrooms</div>
-            <div>source_url · date_collected</div>
-          </div>
-          <div class="pp-table">
-            <h4>property_types</h4>
-            <div><b>PK</b> type_id</div>
-            <div>type_name</div>
-          </div>
-        </div>
-
-        <div class="pp-sql">
-          <span>THE KEY QUERY</span>
+            <div class="pp-sql">
+              <span>THE KEY QUERY</span>
 <pre><code>SELECT c.city_name,
   ROUND(AVG(p.listing_price * 1.0
         / p.square_feet), 2) AS price_per_sqft,
@@ -308,46 +219,41 @@ FROM properties p
 JOIN cities c ON p.city_id = c.city_id
 GROUP BY c.city_id
 ORDER BY sqft_for_1m DESC;</code></pre>
-        </div>
+            </div>
+
+          </div>
+        </details>
+
+        <details>
+          <summary>Why the gap exists</summary>
+          <p class="pp-accordion-intro">This data measures the gap, not its causes. Housing researchers commonly point to:</p>
+          <ul class="pp-plain-list">
+            <li><strong>Land scarcity.</strong> Dense coastal cities have little open land, so space costs more.</li>
+            <li><strong>Jobs and incomes.</strong> High-wage job centers attract buyers who can pay more.</li>
+            <li><strong>Housing type.</strong> In dense markets, $1M mostly buys condos instead of houses.</li>
+            <li><strong>Supply and zoning.</strong> Building rules affect how fast new housing keeps up with demand.</li>
+          </ul>
+        </details>
+
+        <details>
+          <summary>Limitations</summary>
+          <ul class="pp-plain-list">
+            <li><strong>Small sample.</strong> Five listings per city show a pattern, not a citywide average.</li>
+            <li><strong>Asking, not sold.</strong> List prices can differ from final sale prices.</li>
+            <li><strong>One point in time.</strong> All listings were collected on a single day.</li>
+            <li><strong>Size isn't everything.</strong> Location, condition, and amenities aren't captured.</li>
+          </ul>
+        </details>
 
       </div>
 
-    </section>
-
-
-    <!-- LIMITATIONS -->
-    <section class="pp-section pp-limits">
-
-      <div class="pp-section-head">
-        <span class="pp-label">06 / LIMITATIONS</span>
-        <h2>Read the results with care.</h2>
-      </div>
-
-      <ul class="pp-limit-list">
-        <li><strong>Small sample.</strong> Five listings per city show a pattern, not a citywide average.</li>
-        <li><strong>Asking, not sold.</strong> List prices can differ from what homes actually sell for.</li>
-        <li><strong>One point in time.</strong> All listings were collected on a single day.</li>
-        <li><strong>Size isn't everything.</strong> Location, condition, amenities, and neighborhood aren't captured.</li>
-      </ul>
-
-    </section>
-
-
-    <!-- FILES -->
-    <section class="pp-section pp-files">
-
-      <div class="pp-section-head">
-        <span class="pp-label">07 / OPEN DATA</span>
-        <h2>Check the work.</h2>
-        <p>Every number on this page comes from these files.</p>
-      </div>
-
-      <div class="pp-file-links">
-        <a href="../database/price-of-place/properties.csv" download><span>Property dataset</span><em>CSV ↗</em></a>
-        <a href="../database/price-of-place/schema.sql" download><span>Database schema</span><em>SQL ↗</em></a>
-        <a href="../database/price-of-place/queries.sql" download><span>Analysis queries</span><em>SQL ↗</em></a>
-        <a href="../database/price-of-place/real-estate.db" download><span>SQLite database</span><em>DB ↗</em></a>
-        <a href="../database/price-of-place/results.json" download><span>Results</span><em>JSON ↗</em></a>
+      <div class="pp-files-row">
+        <span>DOWNLOAD THE DATA</span>
+        <a href="../database/price-of-place/properties.csv" download>Dataset · CSV</a>
+        <a href="../database/price-of-place/schema.sql" download>Schema · SQL</a>
+        <a href="../database/price-of-place/queries.sql" download>Queries · SQL</a>
+        <a href="../database/price-of-place/real-estate.db" download>Database · DB</a>
+        <a href="../database/price-of-place/results.json" download>Results · JSON</a>
       </div>
 
     </section>
