@@ -4805,3 +4805,45 @@ body.lightbox-open {
   max-height: none;
   object-fit: initial;
 }
+
+/* Soft skills: line up photos with the text edge */
+.soft-skills-page figure {
+  margin-left: 0;
+  margin-right: 0;
+}
+
+/* Soft skills: every row on the same grid so edges line up */
+.soft-skills-page .soft-row.is-reverse,
+.soft-skills-page .soft-reflection.soft-reflection-photo {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(30px, 5vw, 70px);
+  align-items: start;
+}
+
+.soft-skills-page .soft-row.is-reverse .soft-images {
+  justify-self: start;
+}
+
+.soft-skills-page .soft-reflection-figure {
+  width: 100%;
+  max-width: 550px;
+}
+
+.soft-skills-page .soft-feature-photo figcaption,
+.soft-skills-page .soft-reflection-figure figcaption {
+  margin-top: 10px;
+  color: #777777;
+  font-size: 12px;
+}
+
+@media (max-width: 700px) {
+  .soft-skills-page .soft-row.is-reverse,
+  .soft-skills-page .soft-reflection.soft-reflection-photo {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .soft-skills-page .soft-reflection-figure {
+    max-width: none;
+  }
+}
