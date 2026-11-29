@@ -1003,3 +1003,12 @@
     translate: 0 0;
   }
 }
+
+/* Research question in sans-serif */
+.pp-question-text {
+  font-family: "DM Sans", Arial, sans-serif;
+  font-size: clamp(26px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.035em;
+}
