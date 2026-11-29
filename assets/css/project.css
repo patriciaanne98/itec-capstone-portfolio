@@ -4663,3 +4663,29 @@ body.lightbox-open {
     padding-bottom: 25px;
   }
 }
+
+/* Soft skills: make the Google photo bigger next to Bloomberg */
+.soft-portraits:has(img[src*="google-crew"]) {
+  display: grid;
+  grid-template-columns: 2.3fr 1fr;
+  gap: 24px;
+  align-items: end;
+}
+
+.soft-portraits:has(img[src*="google-crew"]) figure {
+  width: auto;
+  max-width: none;
+  margin: 0;
+}
+
+.soft-portraits:has(img[src*="google-crew"]) img {
+  width: 100%;
+  height: auto;
+  max-height: none;
+}
+
+@media (max-width: 700px) {
+  .soft-portraits:has(img[src*="google-crew"]) {
+    grid-template-columns: 1fr;
+  }
+}
