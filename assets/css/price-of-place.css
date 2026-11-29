@@ -1012,3 +1012,122 @@
   line-height: 1.2;
   letter-spacing: -0.035em;
 }
+
+/* ==========================================
+   HOUSES ON A STREET (budget visual)
+========================================== */
+
+.pp-street-stage {
+  display: block;
+}
+
+.pp-street {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 2%;
+  max-width: 1100px;
+  margin-bottom: 90px;
+  padding: 30px 0 0;
+  border-bottom: 3px solid #cfc3e4;
+}
+
+.pp-lot {
+  flex: 0 0 auto;
+  width: var(--w);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.pp-house {
+  width: 100%;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.9s cubic-bezier(0.22, 1, 0.36, 1) var(--delay, 0s);
+}
+
+.pp-street.is-built .pp-house {
+  transform: scaleY(1);
+}
+
+.pp-house svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+  filter: drop-shadow(0 10px 14px rgba(55, 0, 143, 0.18));
+}
+
+.pp-house .h-window {
+  fill: #ffffff;
+  opacity: 0.9;
+  stroke: rgba(22, 19, 28, 0.15);
+  stroke-width: 0.8;
+}
+
+.pp-house .h-door {
+  fill: #ffffff;
+  opacity: 0.75;
+}
+
+/* Labels sit under the ground line */
+.pp-lot-label {
+  position: relative;
+  top: 3px;
+  width: max-content;
+  max-width: 140px;
+  height: 0;
+  padding-top: 14px;
+  text-align: center;
+  transform: translateY(100%);
+}
+
+.pp-lot-label strong {
+  display: block;
+  color: var(--pp-purple);
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.pp-lot-label span {
+  display: block;
+  margin-top: 2px;
+  color: var(--pp-text);
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+@media (max-width: 700px) {
+
+  .pp-street {
+    gap: 1.5%;
+    margin-bottom: 80px;
+  }
+
+  .pp-lot-label {
+    max-width: 70px;
+    padding-top: 10px;
+  }
+
+  .pp-lot-label strong {
+    font-size: 12px;
+  }
+
+  .pp-lot-label span {
+    font-size: 11px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pp-lot,
+  .pp-house {
+    transition: none !important;
+    transform: none !important;
+  }
+}
