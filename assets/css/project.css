@@ -4689,3 +4689,119 @@ body.lightbox-open {
     grid-template-columns: 1fr;
   }
 }
+
+/* ==========================================
+   SOFT SKILLS: varied photo layouts
+========================================== */
+
+.soft-skills-page .soft-row.is-reverse {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 70px;
+  align-items: center;
+}
+
+.soft-skills-page .soft-row.is-reverse .soft-images {
+  order: -1;
+}
+
+.soft-skills-page .soft-feature-copy {
+  columns: 2;
+  column-gap: 60px;
+}
+
+.soft-skills-page .soft-feature-copy h3 {
+  column-span: all;
+}
+
+.soft-skills-page .soft-feature-copy p {
+  break-inside: avoid;
+}
+
+.soft-skills-page .soft-feature-photo {
+  margin: 40px 0 0;
+}
+
+.soft-skills-page .soft-feature-photo img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 640px;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+.soft-skills-page .soft-reflection.soft-reflection-photo {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 70px;
+  align-items: start;
+  max-width: none;
+}
+
+.soft-skills-page .soft-reflection-figure {
+  position: sticky;
+  top: 30px;
+  margin: 0;
+}
+
+.soft-skills-page .soft-reflection-figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: 640px;
+  object-fit: cover;
+}
+
+.soft-skills-page .soft-reflection-copy h2 {
+  margin-top: 0;
+}
+
+.soft-skills-page .soft-feature-photo figcaption,
+.soft-skills-page .soft-reflection-figure figcaption {
+  margin-top: 12px;
+  color: #666666;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+@media (max-width: 700px) {
+
+  .soft-skills-page .soft-row.is-reverse,
+  .soft-skills-page .soft-reflection.soft-reflection-photo {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .soft-skills-page .soft-row.is-reverse .soft-images {
+    order: 0;
+  }
+
+  .soft-skills-page .soft-feature-copy {
+    columns: 1;
+  }
+
+  .soft-skills-page .soft-feature-photo {
+    margin-top: 24px;
+  }
+
+  .soft-skills-page .soft-reflection-figure {
+    position: static;
+    order: 2;
+  }
+
+  .soft-skills-page .soft-reflection-figure img {
+    max-height: 520px;
+    object-fit: cover;
+  }
+}
+
+/* Soft skills: smaller Google photo, no cropping */
+.soft-skills-page .soft-feature-photo {
+  max-width: 760px;
+}
+
+.soft-skills-page .soft-feature-photo img {
+  max-height: none;
+  object-fit: initial;
+}
